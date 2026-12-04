@@ -52,17 +52,17 @@ var_info <- tribble(
 )
 
 # ---- Table 1. Data sources (descriptive, typed in) --------------------------
-t1 <- tribble(
-  ~Data,        ~Source,                                              ~`Used for`,
-  "WNV cases",  "CDC ArboNET, 2002-2025",                             "Severe cases per county and year (outcome)",
-  "Population", "US Census tract centers of population, 2000, 2010, 2020", "Yearly county population; weights for weather",
-  "Weather",    "NOAA GHCN-Daily, 2,703 stations",                    "Spring and summer temperature and rainfall",
-  "Vegetation", "NASA MODIS NDVI, monthly, 1 km",                     "Spring and summer greenness",
-  "Land cover", "USGS Annual NLCD, 30 m",                             "Shares of cropland, pasture, wetlands, developed land, water",
-  "Irrigation", "USDA Census of Agriculture, 2002-2022",              "Share of county that is irrigated",
-  "Location",   "County centers; AWS Terrain Tiles",                  "Latitude, longitude, elevation where people live"
-)
-save_table(t1, "table1_data_sources")
+#t1 <- tribble(
+#  ~Data,        ~Source,                                              ~`Used for`,
+#  "WNV cases",  "CDC ArboNET, 2002-2025",                             "Severe cases per county and year (outcome)",
+#  "Population", "US Census tract centers of population, 2000, 2010, 2020", "Yearly county population; weights for weather",
+#  "Weather",    "NOAA GHCN-Daily, 2,703 stations",                    "Spring and summer temperature and rainfall",
+#  "Vegetation", "NASA MODIS NDVI, monthly, 1 km",                     "Spring and summer greenness",
+#  "Land cover", "USGS Annual NLCD, 30 m",                             "Shares of cropland, pasture, wetlands, developed land, water",
+#  "Irrigation", "USDA Census of Agriculture, 2002-2022",              "Share of county that is irrigated",
+#  "Location",   "County centers; AWS Terrain Tiles",                  "Latitude, longitude, elevation where people live"
+#)
+#save_table(t1, "table1_data_sources")
 
 # ---- Table 2. Prediction error by test and model ----------------------------
 t2 <- read_csv(file.path(dir_out, "model_metrics.csv"), show_col_types = FALSE) |>
