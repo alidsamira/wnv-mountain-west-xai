@@ -1,0 +1,11 @@
+Rank,Variable,Group,Mean |SHAP|,Higher value
+1,Longitude (further east),Location,0.347,Raises risk
+2,"Summer temperature anomaly, last year",Weather,0.182,Raises risk
+3,Irrigated land (%),Land cover,0.163,Raises risk
+4,Pasture (%),Land cover,0.143,Raises risk (weak)
+5,Cropland (%),Land cover,0.135,Raises risk
+6,"Spring temperature anomaly, last year",Weather,0.095,Raises risk
+7,Normal summer temperature,Weather,0.094,Raises risk
+8,"Summer rainfall anomaly, last year",Weather,0.092,Mixed
+9,Summer greenness (NDVI) anomaly,Vegetation,0.086,Raises risk
+10,Summer rainfall anomaly,Weather,0.082,Mixed

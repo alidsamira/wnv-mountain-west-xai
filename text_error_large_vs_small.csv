@@ -1,0 +1,7 @@
+counties,model,RMSE
+large (>=100k),XGB,1.58
+large (>=100k),RF,1.61
+large (>=100k),NB,1.66
+small (<100k),XGB,5.48
+small (<100k),RF,5.49
+small (<100k),NB,5.67

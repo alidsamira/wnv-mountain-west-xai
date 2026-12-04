@@ -1,0 +1,10 @@
+Test,Measure,Regression (NB),Random forest,XGBoost
+Temporal (2022-2025),"RMSE, population-weighted",2.4,2.67,2.27
+Temporal (2022-2025),RMSE,6.07,6.07,6.03
+Temporal (2022-2025),MAE,1.9,2.16,1.84
+Spatial blocks,"RMSE, population-weighted",3.07,2.98,2.87
+Spatial blocks,RMSE,5.42,5.26,5.17
+Spatial blocks,MAE,1.85,2.24,1.54
+Leave-one-year-out,"RMSE, population-weighted",2.8,2.79,2.79
+Leave-one-year-out,RMSE,5.28,5.11,5.1
+Leave-one-year-out,MAE,1.71,1.87,1.53

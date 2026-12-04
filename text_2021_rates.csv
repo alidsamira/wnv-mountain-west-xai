@@ -1,0 +1,4 @@
+model,obs_rate,pred_rate
+NB,5.19,1.37
+RF,5.19,1.22
+XGB,5.19,0.99
